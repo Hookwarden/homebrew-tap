@@ -1,9 +1,9 @@
 class Hookwarden < Formula
   desc "Webhook signature-verification audit tool"
   homepage "https://hookwarden.dev"
-  url "https://registry.npmjs.org/hookwarden/-/hookwarden-0.12.0.tgz"
-  version "0.12.0"
-  sha256 "ac1c8cc4e1b5f1b9632d07312adf3424b99877831fdc610be44b8b5b99bae467"
+  url "https://registry.npmjs.org/hookwarden/-/hookwarden-0.13.0.tgz"
+  version "0.13.0"
+  sha256 "dc3b971c9cba88ae59d0ad516edcabd14f331b290edfd025913ed30ed089ed1b"
   license "Apache-2.0"
 
   livecheck do
@@ -24,12 +24,12 @@ class Hookwarden < Formula
   # These override the top-level npm-tarball URL.
   on_linux do
     on_arm do
-      url "https://github.com/Hookwarden/hookwarden/releases/download/v0.12.0/hookwarden-linux-arm64"
-      sha256 "337bb82f5d3a18e62d10de6da62bdd27bc4d5efd37881c2510cde85e533209d7"
+      url "https://github.com/Hookwarden/hookwarden/releases/download/v0.13.0/hookwarden-linux-arm64"
+      sha256 "c3f816d45d69112dbec683b8792cfc276e42a3da357fffb90e9f1ab64f143148"
     end
     on_intel do
-      url "https://github.com/Hookwarden/hookwarden/releases/download/v0.12.0/hookwarden-linux-x64"
-      sha256 "48239d7e34cc859fc6672ea0ec4b21c3032a22d9efa5343f75729e7bbd08d52e"
+      url "https://github.com/Hookwarden/hookwarden/releases/download/v0.13.0/hookwarden-linux-x64"
+      sha256 "84cf299ca5d1088e2525f8c90ac0f4072f3e9977533826e8e9bd0c2bdee42fde"
     end
   end
 
